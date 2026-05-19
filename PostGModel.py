@@ -12,7 +12,7 @@ from sklearn.linear_model import LogisticRegression
 # % of predictions correct 
 from sklearn.metrics import accuracy_score
 
-conn = sqlite3.connect("valorant.sqlite")
+conn = sqlite3.connect("data/valorant.sqlite")
 
 # load table
 games = pd.read_sql("SELECT * FROM Games;", conn)

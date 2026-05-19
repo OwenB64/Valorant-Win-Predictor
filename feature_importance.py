@@ -6,7 +6,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LogisticRegression
 
 # Connect to database
-conn = sqlite3.connect("valorant.sqlite")
+conn = sqlite3.connect("data/valorant.sqlite")
 
 # Load tables
 games = pd.read_sql("SELECT * FROM Games;", conn)

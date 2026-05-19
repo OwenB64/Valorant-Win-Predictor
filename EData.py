@@ -4,7 +4,7 @@ import os
 print(os.getcwd())
 
 # connect python to database file
-conn = sqlite3.connect("valorant.sqlite")
+conn = sqlite3.connect("data/valorant.sqlite")
 
 # what tables exist in this database?
 query = """
